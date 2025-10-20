@@ -1,0 +1,457 @@
+/* Slide overlay styles for hero section */
+.slide-overlay {
+	position: absolute;
+	left: 0;
+	bottom: 0;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+			justify-content: flex-end;
+			align-items: flex-start;
+			padding: 0 0 16px 16px;
+			bottom: 0;
+			left: 0;
+			right: auto;
+			top: auto;
+	background: linear-gradient(90deg, rgba(0,0,0,0.6) 30%, rgba(0,0,0,0.1) 100%, rgba(0,0,0,0) 100%);
+	box-sizing: border-box;
+	z-index: 3;
+}
+
+.slide-title {
+	font-size: 4vw;
+	font-weight: 900;
+	color: #fff;
+		margin: 0 0 10px 0;
+	letter-spacing: 2px;
+	line-height: 1.1;
+}
+
+.slide-desc {
+	color: #eaeaea;
+	font-size: 1.3vw;
+	font-weight: 600;
+		margin-bottom: 16px;
+	text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.slide-buttons {
+			display: flex;
+			gap: 12px;
+			margin-bottom: 0;
+			align-items: flex-end;
+}
+
+.slide-buttons .btn {
+	background: #fff;
+	color: #111;
+	border: none;
+	border-radius: 24px;
+	padding: 10px 22px;
+	font-size: 1.1vw;
+	font-weight: 700;
+	margin-right: 0;
+	cursor: pointer;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+	transition: background 0.2s, color 0.2s;
+}
+.slide-buttons .btn:last-child {
+	background: #111;
+	color: #fff;
+}
+.slide-buttons .btn:hover {
+	background: #222;
+	color: #fff;
+}
+
+body {
+	margin: 0;
+	font-family: Arial, Helvetica, sans-serif;
+	background: #fff;
+}
+
+.navbar {
+	width: 100%;
+	box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+
+.navbar-top {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background: #f5f5f5;
+	padding: 6px 32px 0 32px;
+	font-size: 13px;
+}
+.navbar-icons {
+	display: flex;
+	gap: 16px;
+}
+.nav-icon {
+	height: 18px;
+	width: auto;
+	vertical-align: middle;
+}
+.navbar-links {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	color: #222;
+}
+.navbar-links a {
+	color: #222;
+	text-decoration: none;
+	font-weight: 500;
+}
+.navbar-main {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 16px 32px 0 32px;
+	background: #fff;
+}
+.navbar-logo img {
+	height: 40px;
+	width: auto;
+}
+.navbar-menu {
+	display: flex;
+	gap: 24px;
+	margin-left: 40px;
+}
+.navbar-menu a {
+	color: #222;
+	text-decoration: none;
+	font-weight: bold;
+	font-size: 16px;
+}
+.navbar-actions {
+	display: flex;
+	align-items: center;
+	gap: 18px;
+}
+.search-container {
+	display: flex;
+	align-items: center;
+	background: #f5f5f5;
+	border-radius: 20px;
+	padding: 4px 12px;
+	margin-right: 8px;
+}
+.search-icon {
+	font-size: 18px;
+	color: #888;
+	margin-right: 6px;
+}
+.search-input {
+	border: none;
+	background: transparent;
+	outline: none;
+	font-size: 15px;
+	width: 100px;
+}
+.action-icon {
+	font-size: 22px;
+	color: #222;
+	cursor: pointer;
+	margin-left: 4px;
+}
+@media (max-width: 900px) {
+	.navbar-main {
+		flex-direction: column;
+		align-items: flex-start;
+		padding: 16px 12px 0 12px;
+	}
+	.navbar-menu {
+		margin-left: 0;
+		gap: 16px;
+		font-size: 15px;
+	}
+	.navbar-logo img {
+		height: 32px;
+	}
+}
+
+.slideshow-container {
+	width: 100vw;
+	height: 60vh;
+	position: relative;
+	margin: 0;
+	overflow: hidden;
+}
+
+/* Hide the images by default */
+.mySlides {
+	display: none;
+			width: 100vw;
+			height: 60vh;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				position: static;
+}
+
+.video1 {
+		width: 100vw;
+			height: 60vh;
+		object-fit: cover;
+		display: block;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+	cursor: pointer;
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	width: auto;
+	padding: 16px;
+	color: white;
+	font-weight: bold;
+	font-size: 32px;
+	transition: 0.6s ease;
+	border-radius: 0 3px 3px 0;
+	user-select: none;
+	z-index: 2;
+	background: rgba(0,0,0,0.3);
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+	position: absolute;
+	left: 0;
+	bottom: 0;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+	align-items: flex-start;
+	padding: 40px 0 40px 40px;
+	background: linear-gradient(90deg, rgba(0,0,0,0.6) 30%, rgba(0,0,0,0.1) 100%, rgba(0,0,0,0) 100%);
+	box-sizing: border-box;
+	z-index: 10;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+.container {
+  position: relative;
+  width: 50%;
+}
+
+/* Make the image responsive */
+.container img {
+  width: 100%;
+  height: auto;
+}
+
+/* Style the button and place it in the middle of the container/image */
+.container .btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #555;
+  color: white;
+  font-size: 16px;
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.container .btn:hover {
+  background-color: black;
+}
+
+.video-view {
+  position: relative;
+  width: 300px;
+  height: 100px;
+}
+
+.video-view .video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background-color: #ccc;
+}
+
+.video-view .video-content {
+  position: sticky;
+  bottom: 4rem;
+  
+}
+ 
+.interactive-buttons {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #555;
+  color: white;
+  font-size: 16px;
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  border-radius: 100px;
+}
+.interactive-buttons1 {
+  position:absolute;
+  top: 49%;
+  left: 60%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #f8f7f7;
+  color: rgb(0, 0, 0);
+  font-size: 16px;
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  border-radius: 100px;
+ 
+}
+
+.interactive-buttons3 {
+  position:absolute;
+  top: 49%;
+  left:28%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #f8f7f7;
+  color: rgb(0, 0, 0);
+  font-size: 16px;
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  border-radius: 100px;
+ 
+}
+.interactive-buttons {
+	position: absolute;
+	top: 92%;
+	left: 3%;
+	transform: translate(-50%, -50%);
+	-ms-transform: translate(-50%, -50%);
+	background-color: #f8f7f7;
+	color: rgb(0, 0, 0);
+	font-size: 16px;
+	padding: 12px 24px;
+	border: none;
+	cursor: pointer;
+	border-radius: 5px;
+	border-radius: 100px;
+	display: flex; /* make this a button group container */
+	gap: 16px;     /* space between Shop and Watch buttons */
+	align-items: center;
+
+}
+
+.interactive-buttons2{
+	position: absolute;
+ 	top: 92%;
+	left: 7%;
+  	transform: translate(-50%, -50%);
+  	-ms-transform: translate(-50%, -50%);
+  	background-color: #f8f7f7;
+  color: rgb(0, 0, 0);
+  font-size: 16px;
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  border-radius: 100px;
+  
+}
+.video-text1 {
+  position: absolute;
+  left: 40px;
+  bottom: 60px;       /* moved down so it sits just above the buttons */
+  transform: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: left;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+  white-space: nowrap;
+  max-width: 60%;
+  z-index: 25;
+  text-decoration: none;
+  
+}
+
+.video-text2 {
+  position: absolute;
+  left: 40px;
+  bottom: 90%;      /* sits above video-text1 */
+  transform: none;
+  color: white;
+  font-size: 30px;
+  font-weight: 700;
+  text-align: left;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+  white-space: nowrap;
+  max-width: 60%;
+  z-index: 26;
+}
+
+.video-text3 {
+  position: absolute;
+  left: 40px;
+  bottom: 90%;      /* sits above video-text1 */
+  transform: none;
+  color: white;
+  font-size: 30px;
+  font-weight: 700;
+  text-align: left;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+  white-space: nowrap;
+  max-width: 60%;
+  z-index: 26;
+}
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
